@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Email Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Smart Email Generator</h1>
+      <p>Create a ready-to-send email using Claude AI.</p>
+
+      <form id="emailForm">
+        <label for="tone">Tone</label>
+        <select id="tone" required>
+          <option value="">Select tone</option>
+          <option value="formal">Formal</option>
+          <option value="casual">Casual</option>
+        </select>
+
+        <label for="purpose">Purpose</label>
+        <select id="purpose" required>
+          <option value="">Select purpose</option>
+          <option value="job application">Job Application</option>
+          <option value="follow-up">Follow-up</option>
+        </select>
+
+        <label for="details">What do you want to say?</label>
+        <textarea
+          id="details"
+          rows="5"
+          placeholder="Example: Apply for AI internship at OpenAI and mention my ML projects."
+          required
+        ></textarea>
+
+        <button type="submit">Generate Email</button>
+      </form>
+
+      <section>
+        <h2>Generated Email</h2>
+        <pre id="result">Your generated email will appear here...</pre>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
